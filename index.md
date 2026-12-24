@@ -3,7 +3,7 @@ title: Home (خانه)
 nav_order: 0
 ---
 
-Welcome to ABCkurdistan! (به ای بی سی خوش آمدید!)
+Welcome to ABCkurdistan! (به ای بی سی کردستان خوش آمدید!)
 ---
 title: Home (خانه)
 nav_order: 0
