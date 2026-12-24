@@ -1,3 +1,4 @@
-theme: minima
-title: ABCkursistan
+remote_theme: just-the-docs/just-the-docs
+title: ABCkurdistan
 description: Teaching all languages in Iran and outside of Iran
+search_enabled: true
