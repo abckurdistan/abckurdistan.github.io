@@ -111,6 +111,54 @@
   src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70kbu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrmAvSNAHtMV5v5fpBL2J5Rgbj-Bo7iObFo1Dp.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
+
+#languages {
+  height: auto !important;
+  padding-bottom: 60px;
+}
+#languages .lg-stage {
+  position: static !important;
+  height: auto !important;
+  padding-top: 120px !important;
+  overflow: visible !important;
+}
+#languages .lg-viewport {
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px var(--space-2);
+}
+#languages .lg-viewport::-webkit-scrollbar { display: none; }
+#languages .lg-track {
+  display: flex !important;
+  width: max-content !important;
+  gap: 16px;
+  animation: none !important;
+  translate: none !important;
+}
+#languages .lg-panel {
+  flex: none;
+  width: 300px !important;
+  scroll-snap-align: start;
+}
+.lg-prev, .lg-next {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--color-2);
+  background: var(--color-1);
+  color: var(--color-2);
+  font-size: 24px;
+  cursor: pointer;
+  flex: none;
+}
+
+  
 </style>
 <style data-8b-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
@@ -567,24 +615,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:languages-track" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
-@property --languages-p { syntax: '<number>'; inherits: false; initial-value: 0; }
-@property --languages-q { syntax: '<number>'; inherits: false; initial-value: 0; }
-@supports (animation-timeline: view()) and (order: sibling-index()) {
-@layer scenes {
-#languages { --languages-travel: max(1px, var(--languages-track-w, 0px) + 2 * var(--languages-track-x, 0px) - var(--languages-view-cw, 0px)); --languages-panel: min(320px, 76vw); height: calc(100svh + var(--languages-travel)); padding-bottom: 0; view-timeline: --languages-track block; }
-#languages .lg-stage { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; overflow: clip; padding-top: 72px; }
-#languages .lg-viewport { max-width: none; padding-inline: max(var(--space-2), calc((100% - 1240px) / 2)); }
-#languages .lg-track { display: flex; width: max-content; animation-name: languages-travel; animation-duration: auto; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --languages-track; animation-range: contain 0% contain 100%; translate: calc(var(--languages-p) * -1 * var(--languages-travel)) 0; }
-#languages .lg-panel { flex: none; width: var(--languages-panel); min-height: min(420px, 52svh); }
-#languages .lg-shape { --languages-x0: calc(var(--languages-track-x, 0px) + var(--i) * (var(--languages-panel) + 16px)); --languages-k: clamp(0, (var(--languages-x0) - 98vw) / 1px + 1, 1); animation-name: languages-arrive; animation-duration: auto; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --languages-track; animation-range: contain calc(var(--languages-x0) - 110vw) contain calc(var(--languages-x0) - 76vw); rotate: calc(var(--languages-r0) * (1 - var(--languages-q)) * var(--languages-k)); translate: calc(var(--languages-x) * (1 - var(--languages-q)) * var(--languages-k)) 0; }
-#languages .lg-shape--a { --languages-r0: -100deg; --languages-x: 30%; }
-#languages .lg-shape--b { --languages-r0: 140deg; --languages-x: -40%; }
-@keyframes languages-travel { 0% { --languages-p: 0; } 100% { --languages-p: 1; } }
-@keyframes languages-arrive { 0% { --languages-q: 0; } 100% { --languages-q: 1; } }
-}
-}
-</style>
+
 <style data-8b-part="scene:levels-meter" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --levels-span-m-tag-tx { syntax: '<number>'; inherits: true; initial-value: 0.0547; }
 @property --levels-span-m-tag-ty { syntax: '<number>'; inherits: true; initial-value: 0; }
