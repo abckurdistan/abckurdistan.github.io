@@ -260,40 +260,7 @@ button { font: inherit; color: inherit; }
 #navigation #nav-overlay[popover]:not(:popover-open) { display: none; }
 }
 @layer base { #navigation :where(#nav-overlay[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
-  #navigation .has-dropdown {
-  position: relative;
-}
-#navigation .has-dropdown > .dropdown {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 0;
-  min-width: 260px;
-  margin-top: 8px;
-  padding: 8px;
-  background: var(--color-1);
-  border: 1px solid var(--color-11);
-  border-radius: 16px;
-  box-shadow: var(--shadow-1);
-  list-style: none;
-  z-index: 100;
-}
-#navigation .has-dropdown:focus-within > .dropdown {
-  display: block;
-}
-#navigation .has-dropdown > .dropdown li a {
-  display: block;
-  padding: 8px 14px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-family: var(--font-2);
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--color-2);
-}
-#navigation .has-dropdown > .dropdown li a:hover {
-  background: var(--color-5);
-}
+ 
 </style>
 
 
@@ -724,20 +691,10 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
       <span class="nav-logo__mark" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="nav-logo__word">ABCkurdistan</span>
     </a>
-   <nav aria-label="Main">
+  <nav aria-label="Main">
   <ul class="nav-links">
     <li><a class="m-link" href="#languages">Languages</a></li>
-    <li class="has-dropdown">
-  <a class="m-link" href="#trial" tabindex="0">Learn Free (آموزش رایگان) ▾</a>
-  <ul class="dropdown">
-        <li><a href="#languages">Kurdish Kurmanji (کردی کورمانجی)</a></li>
-        <li><a href="#languages">Kurdish Sorani (کردی سورانی)</a></li>
-        <li><a href="#languages">English (انگلیسی)</a></li>
-        <li><a href="#languages">Persian (فارسی)</a></li>
-        <li><a href="#languages">Arabic (عربی)</a></li>
-        <li><a href="#languages">Turkish (ترکی)</a></li>
-      </ul>
-    </li>
+    <li><a class="m-link" href="#trial">Learn Free</a></li>
     <li><a class="m-link" href="#levels">Levels</a></li>
     <li><a class="m-link" href="#prices">Prices</a></li>
     <li><a class="m-link" href="#contact">Contact</a></li>
