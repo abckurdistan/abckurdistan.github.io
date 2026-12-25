@@ -9,7 +9,13 @@ nav_order: 0
 We are a language institute dedicated to teaching Kurdish, English, Persian, Arabic, and Turkish. 
 
 (ما یک مؤسسه زبان هستیم که به آموزش کردی، انگلیسی، فارسی، عربی و ترکی اختصاص دارد.)
+## What We Teach (چه چیزی تدریس می‌کنیم؟)
 
+- **Kurdish (کردی)** — Kurmanji and Sorani, from beginner to advanced. (کورمانجی و سورانی، از مبتدی تا پیشرفته)
+- **English (انگلیسی)** — Speaking, grammar, and vocabulary for everyday use. (مکالمه، گرامر و لغات برای استفاده روزمره)
+- **Persian (فارسی)** — For those who do not speak Persian yet. (برای کسانی که هنوز فارسی نمی‌دانند)
+- **Arabic (عربی)** — Modern Standard Arabic and conversation. (عربی معیار و مکالمه)
+- **Turkish (ترکی)** — Practical Turkish for daily life. (ترکی کاربردی برای زندگی روزمره)
 ---
 
 ## Our Languages (زبان‌های ما)
@@ -33,8 +39,6 @@ We are a language institute dedicated to teaching Kurdish, English, Persian, Ara
 - **All Levels** — From beginner to advanced.
 -
 -   (همه سطوح — از مبتدی تا پیشرفته)
-
-![Test Image](https://cdn.jsdelivr.net/gh/abckurdistan/abckurdistan-images@main/abc.jpg)
 
 
 ---
