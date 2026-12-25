@@ -3,6 +3,7 @@ title: Home (خانه)
 nav_order: 0
 ---
 
+![ABCkurdistan Logo](https://cdn.jsdelivr.net/gh/abckurdistan/abckurdistan-images@main/abc.jpg){: width="150" }
 # Welcome to ABCkurdistan
 
 We are a language institute dedicated to teaching Kurdish, English, Persian, Arabic, and Turkish. 
