@@ -1,0 +1,13 @@
+.site-header {
+  .site-logo {
+    width: 3rem;
+  }
+  @include mq(md) {
+    .site-logo {
+      width: 5.5rem;
+    }
+    .site-title {
+      font-size: 1.25rem !important;
+    }
+  }
+}
