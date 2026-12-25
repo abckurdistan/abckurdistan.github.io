@@ -736,6 +736,32 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 }
 }
 }
+
+
+
+#languages .lg-head {
+  display: block !important;
+  text-align: center !important;
+  margin-bottom: 32px !important;
+}
+#languages .lg-head h1 {
+  text-align: center !important;
+  margin-bottom: 16px !important;
+}
+#languages .lg-head .lg-lead {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 16px !important;
+  max-width: 700px !important;
+  margin: 0 auto !important;
+}
+#languages .lg-head .m-text {
+  text-align: center !important;
+}
+
+
+  
 </style>
 </head>
 <body>
@@ -791,16 +817,28 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 <!-- languages: first screen: h1 "Five languages, one front door (پنج زبان، یک دروازه)", a short paragraph with a button, and a pinned sideways track of eight language panels with a greeting, a name, days and levels (animation: scene:languages-track) -->
 <section id="languages" data-8b-section="languages" aria-labelledby="languages-title">
   <div class="lg-stage">
-    <div class="wrap lg-head">
-      <h1 class="m-text-3" id="languages-title">Five languages, one front door <br> <span dir="rtl" style="display: block; text-align: right !important; width: 100%;">"پنج زبان، یک دروازه"</h1>
-      <div class="lg-lead"><p class="m-text">
-  <span dir="ltr">Every language runs on weekday evenings, in the school and online.</span>
-  <br>
- <span dir="rtl" style="display: block; text-align: right !important; width: 100%;">هر زبان در شب‌های روزهای هفته، حضوری و آنلاین برگزار می‌شود.</span>
-  <span dir="ltr">Start from nothing or from rusty, and come back for a second one.</span>
-</p>
-      <a class="m-btn" href="#trial"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
-    </div>
+   <div class="wrap lg-head">
+  <h1 class="m-text-3" id="languages-title" style="text-align: center;">
+    Five languages, one front door
+    <br>
+    <span dir="rtl" style="display: block; font-size: 0.8em;">پنج زبان، یک دروازه</span>
+  </h1>
+  <div class="lg-lead" style="text-align: center; justify-items: center; margin: 24px auto 0; max-width: 700px;">
+    <p class="m-text">
+      Every language runs on weekday evenings, in the school and online.
+      <br>
+      <span dir="rtl" style="display: block;">هر زبان در شب‌های روزهای هفته، حضوری و آنلاین برگزار می‌شود.</span>
+      <br>
+      Start from nothing or from rusty, and come back for a second one.
+    </p>
+    <a class="m-btn" href="#trial">
+      <span class="m-btn__label">Book a free class</span>
+      <svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+</div>
+
+    
 <div class="lg-viewport" data-8b-box="languages-view@section">
 <ul class="lg-track" data-8b-items data-8b-box="languages-track@section">
 
