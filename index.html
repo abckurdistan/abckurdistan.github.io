@@ -113,50 +113,54 @@
 }
 
 
-#languages {
-  height: auto !important;
-  padding-bottom: 60px;
+  
+@media (min-width: 900px) {
+  #languages .lg-viewport {
+    overflow: visible !important;
+    display: block !important;
+  }
+  #languages .lg-track {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    gap: 16px !important;
+    animation: none !important;
+    translate: none !important;
+    padding: 0 var(--space-2) !important;
+  }
+  #languages .lg-panel {
+    width: auto !important;
+    min-height: 320px !important;
+  }
+  #languages .lg-prev,
+  #languages .lg-next {
+    display: none !important;
+  }
 }
-#languages .lg-stage {
-  position: static !important;
-  height: auto !important;
-  padding-top: 120px !important;
-  overflow: visible !important;
+
+@media (max-width: 899.98px) {
+  #languages .lg-viewport {
+    overflow-x: auto !important;
+    scroll-behavior: smooth !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
+    display: block !important;
+  }
+  #languages .lg-viewport::-webkit-scrollbar { display: none !important; }
+  #languages .lg-track {
+    display: flex !important;
+    width: max-content !important;
+    gap: 16px !important;
+    animation: none !important;
+    translate: none !important;
+    padding: 0 var(--space-2) !important;
+  }
+  #languages .lg-panel {
+    flex: none !important;
+    width: 280px !important;
+  }
 }
-#languages .lg-viewport {
-  overflow-x: auto;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 16px var(--space-2);
-}
-#languages .lg-viewport::-webkit-scrollbar { display: none; }
-#languages .lg-track {
-  display: flex !important;
-  width: max-content !important;
-  gap: 16px;
-  animation: none !important;
-  translate: none !important;
-}
-#languages .lg-panel {
-  flex: none;
-  width: 300px !important;
-  scroll-snap-align: start;
-}
-.lg-prev, .lg-next {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  border: 2px solid var(--color-2);
-  background: var(--color-1);
-  color: var(--color-2);
-  font-size: 24px;
-  cursor: pointer;
-  flex: none;
-}
+
 
   
 </style>
@@ -796,7 +800,6 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </p>
       <a class="m-btn" href="#trial"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
     </div>
-<button class="lg-prev" type="button">‹</button>
 <div class="lg-viewport" data-8b-box="languages-view@section">
 <ul class="lg-track" data-8b-items data-8b-box="languages-track@section">
 <li class="lg-panel">
@@ -843,7 +846,6 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
           <span class="m-shape-2 lg-shape lg-shape--a" aria-hidden="true"></span><span class="m-shape-4 lg-shape lg-shape--b" aria-hidden="true"></span>
         </li>
       </ul>
-<button class="lg-next" type="button">›</button>
 </div>
     </div>
 </section>
