@@ -260,7 +260,32 @@ button { font: inherit; color: inherit; }
 #navigation #nav-overlay[popover]:not(:popover-open) { display: none; }
 }
 @layer base { #navigation :where(#nav-overlay[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
- 
+
+
+
+.lg-nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+.lg-prev, .lg-next {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--color-2);
+  background: var(--color-1);
+  color: var(--color-2);
+  font-size: 24px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.lg-prev:hover, .lg-next:hover {
+  background: var(--color-5);
+}
+
+
+  
 </style>
 
 
@@ -1272,6 +1297,16 @@ if (open) open.hidePopover();
 if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAnimationFrame(settled))); else settled();
 });
 })();
+</script>
+  <script>
+  const track = document.querySelector('.lg-track');
+  const prev = document.querySelector('.lg-prev');
+  const next = document.querySelector('.lg-next');
+  if (track && prev && next) {
+    const getStep = () => (document.querySelector('.lg-panel')?.offsetWidth || 300) + 16;
+    prev.addEventListener('click', () => track.scrollBy({ left: -getStep(), behavior: 'smooth' }));
+    next.addEventListener('click', () => track.scrollBy({ left: getStep(), behavior: 'smooth' }));
+  }
 </script>
 </body>
 </html>
